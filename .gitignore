@@ -1,0 +1,9 @@
+node_modules
+dist
+build
+*.log
+*.sqlite
+/.env
+/server/node_modules
+/client/node_modules
+
